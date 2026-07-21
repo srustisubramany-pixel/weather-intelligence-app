@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence",
+  "description": "An intelligent weather dashboard featuring location search, real-time atmospheric metrics, 7-day forecasts, and dynamic lifestyle recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
